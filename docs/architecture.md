@@ -44,6 +44,14 @@ src/app
 - Separation of Concerns
 - Single Responsibility Principle
 
+## Design Principles
+
+- Keep it simple.
+- Don't over-engineer.
+- Build only what is required.
+- Prefer readability over cleverness.
+- Introduce abstraction only when it solves a real problem.
+
 ## State Management
 
 Current:

@@ -8,4 +8,5 @@ export interface Employee {
   department: string;
   designation: string;
   status: 'Active' | 'Inactive';
+  joiningDate: Date;
 }
