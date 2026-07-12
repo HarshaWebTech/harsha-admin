@@ -1,1 +1,29 @@
-<p>header works!</p>
+<header class="header">
+
+  <div class="header-left">
+    <button class="menu-btn">
+      <span class="material-icons">menu</span>
+    </button>
+
+    <h2>Admin Portal</h2>
+  </div>
+
+  <div class="header-right">
+
+    <button class="icon-btn">
+      <span class="material-icons">notifications</span>
+    </button>
+
+    <div class="profile">
+
+      <div class="avatar">
+        {{ displayName.charAt(0).toUpperCase() }}
+      </div>
+
+      <span>{{ displayName }}</span>
+
+    </div>
+
+  </div>
+
+</header>

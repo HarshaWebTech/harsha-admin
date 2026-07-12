@@ -1,1 +1,45 @@
-<p>employee-list works!</p>
+<div class="employee-list">
+
+  <h2>Employees</h2>
+
+  @if (employees.length === 0) {
+
+    <p>No employees found.</p>
+
+  } @else {
+
+    <table>
+
+      <thead>
+        <tr>
+          <th>Employee ID</th>
+          <th>Name</th>
+          <th>Department</th>
+          <th>Designation</th>
+          <th>Email</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        @for (employee of employees; track employee.id) {
+
+          <tr>
+            <td>{{ employee.employeeId }}</td>
+            <td>{{ employee.firstName }} {{ employee.lastName }}</td>
+            <td>{{ employee.department }}</td>
+            <td>{{ employee.designation }}</td>
+            <td>{{ employee.email }}</td>
+            <td>{{ employee.status }}</td>
+          </tr>
+
+        }
+
+      </tbody>
+
+    </table>
+
+  }
+
+</div>

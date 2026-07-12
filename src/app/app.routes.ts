@@ -1,7 +1,5 @@
 import { Routes } from '@angular/router';
 import { MainLayout } from './layouts/main-layout/main-layout';
-import { Dashboard } from './features/dashboard/dashboard';
-import { EmployeeList } from './features/employees/pages/employee-list/employee-list';
 
 export const routes: Routes = [
   {
@@ -15,16 +13,26 @@ export const routes: Routes = [
       },
       {
         path: 'dashboard',
-        component: Dashboard
+        loadComponent: () =>
+          import('./features/dashboard/dashboard')
+            .then(c => c.Dashboard)
       },
       {
         path: 'employees',
-        component: EmployeeList
+        loadComponent: () =>
+          import('./features/employees/pages/employee-list/employee-list')
+            .then(c => c.EmployeeList)
       },
       {
-        path: '**',
-        redirectTo: 'dashboard'
+        path: 'employees/:id',
+        loadComponent: () =>
+          import('./features/employees/pages/employee-details/employee-details')
+            .then(c => c.EmployeeDetails)
       }
     ]
+  },
+  {
+    path: '**',
+    redirectTo: 'dashboard'
   }
 ];
