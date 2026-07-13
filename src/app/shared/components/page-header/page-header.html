@@ -1,0 +1,21 @@
+<div class="page-header">
+
+  <div class="page-header__content">
+
+    <h1>{{ title() }}</h1>
+
+    @if (subtitle()) {
+      <p>{{ subtitle() }}</p>
+    }
+
+  </div>
+
+  @if (showButton()) {
+
+    <button type="button" class="primary-btn">
+      {{ buttonText() }}
+    </button>
+
+  }
+
+</div>
